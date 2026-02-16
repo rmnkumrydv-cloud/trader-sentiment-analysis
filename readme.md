@@ -1,4 +1,11 @@
-Trader Behavior & Sentiment-Based Profitability Analysis
+
+
+📊 Trader Behavior & Sentiment-Based Profitability Analysis
+📌 Live Application
+
+🚀 Streamlit App:
+👉 https://trader-profit-predictor.streamlit.app/
+
 📌 Project Overview
 
 This project analyzes how trader performance and behavior change across different market sentiment regimes using historical trade data and the Fear & Greed Index.
@@ -13,7 +20,7 @@ How trader segmentation impacts performance
 
 Whether sentiment + behavioral features can predict next-day profitability
 
-How insights can be converted into actionable strategy rules
+How insights can be translated into actionable trading strategies
 
 This project includes Exploratory Data Analysis (EDA), behavioral segmentation, predictive modeling, and an interactive Streamlit dashboard.
 
@@ -41,29 +48,13 @@ trader-sentiment-analysis/
 ├── profit_prediction_model.pkl # Trained ML model
 ├── requirements.txt            # Project dependencies
 ├── Presentation.pptx.pdf       # Final presentation
+└── Data Science Intern project.docx
 
-
-📊 Key Performance Metrics
-
-The following metrics were analyzed:
-
-Daily Profit & Loss (PnL)
-
-Win rate
-
-Trade frequency
-
-Average trade size
-
-Long/Short ratio
-
-Drawdown proxy
-
-🔎 Key Insights
+📊 Key Insights
 1️⃣ Profitability Peaks During Fear Regimes
 
 Average daily PnL is highest during Fear and Extreme Fear conditions.
-Volatility-driven market environments create larger profit opportunities.
+Volatility-driven environments create larger profit opportunities.
 
 2️⃣ Win Rate Is Highest During Extreme Greed
 
@@ -73,20 +64,20 @@ This suggests smaller but more consistent wins in Greed markets.
 3️⃣ Infrequent Traders Outperform Frequent Traders
 
 Infrequent traders generate more than 2x higher average PnL compared to frequent traders.
-This indicates that selective, high-conviction trading outperforms overtrading.
+Selective trading outperforms overtrading.
 
 4️⃣ Larger Position Sizes Correlate With Higher Profitability
 
 Large position traders earn nearly 4x higher average PnL than small position traders.
-Capital commitment appears strongly associated with performance.
+Capital commitment strongly correlates with returns.
 
 5️⃣ Behavioral Shifts Occur Across Sentiment Regimes
 
-Directional bias and trade frequency change based on market sentiment, confirming sentiment-sensitive behavior.
+Directional bias and trade frequency change based on market sentiment.
 
 🤖 Machine Learning Model
 
-A Random Forest classifier was built to predict next-day profitability buckets:
+Model: Random Forest Classifier
 
 Target:
 
@@ -94,9 +85,9 @@ Low
 
 Medium
 
-High profitability
+High next-day profitability
 
-Features Used:
+Features:
 
 Win rate
 
@@ -106,26 +97,14 @@ Long ratio
 
 Sentiment value
 
-The trained model is saved as:
+The trained model is stored as:
 
 profit_prediction_model.pkl
 
 
-Feature importance analysis shows that both sentiment and behavioral features contribute to predictive performance.
+The deployed Streamlit app allows users to input behavioral and sentiment parameters to predict next-day profitability bucket.
 
-📊 Streamlit Dashboard
-
-An interactive dashboard was developed to:
-
-Input behavioral and sentiment features
-
-Predict next-day profitability bucket
-
-Display prediction probabilities
-
-Visualize feature importance
-
-🚀 Running the Project S
+🚀 Running the Project Locally
 1️⃣ Clone the repository
 git clone https://github.com/yourusername/trader-sentiment-analysis.git
 cd trader-sentiment-analysis
@@ -152,15 +131,11 @@ Streamlit
 
 📈 Actionable Strategy Recommendations
 
-Based on the findings:
-
-Increase position size selectively during Fear regimes.
+Increase capital allocation selectively during Fear regimes.
 
 Reduce exposure and avoid overtrading during Greed regimes.
 
-Encourage selective trading behavior over high-frequency execution.
-
-Apply segment-specific risk controls.
+Apply segment-specific trading discipline.
 
 📌 Conclusion
 
@@ -170,8 +145,8 @@ Market sentiment significantly impacts trading performance.
 
 Behavioral patterns vary across regimes.
 
-Position sizing and trading frequency strongly influence profitability.
+Position sizing and trade frequency strongly influence profitability.
 
-Sentiment + behavior features provide predictive signal.
+Sentiment + behavioral features provide predictive signal.
 
-Data-driven rules can be translated into actionable strategies.
+Data-driven rules can be translated into actionable trading strategies.
